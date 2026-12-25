@@ -64,5 +64,108 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-FACTOR — Integer Factorization Bounties is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://projectfactor.io/
+FACTOR — Integer Factorization Bounties is a decentralized infrastructure protocol that rewards real mathematical problem‑solving through useful proof‑of‑work. It transforms cryptographic mining into an open marketplace for integer factorization, accessible to researchers, miners, developers, and institutions. The platform offers a bounty system where users can submit integer factorization challenges, set rewards, and earn tokens for solving them. FACTOR also provides APIs and MCP endpoints for integrating factoring services into applications, enabling AI agents, and supporting enterprise use cases. The project is open‑source, community‑driven, and aims to advance post‑quantum research while providing practical utility.
+
+**Areas:** Company · Blockchain · Cryptography · Bounty · API
+
+## FACTOR — Integer Factorization Bounties on APIs.io
+
+Everything profiled for FACTOR — Integer Factorization Bounties is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/projectfactor-io/](https://apis.io/providers/projectfactor-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [FACTOR — Integer Factorization Bounties Bounties API](https://apis.io/apis/projectfactor-io/projectfactor-io-bounties-api/) — The Bounties API from FACTOR — Integer Factorization Bounties, for bounties.
+- [FACTOR — Integer Factorization Bounties Bounty Requests API](https://apis.io/apis/projectfactor-io/projectfactor-io-bounty-requests-api/) — The Bounty Requests API from FACTOR — Integer Factorization Bounties, for bounty requests.
+- [FACTOR — Integer Factorization Bounties Capabilities API](https://apis.io/apis/projectfactor-io/projectfactor-io-capabilities-api/) — The Capabilities API from FACTOR — Integer Factorization Bounties, for capabilities.
+- [FACTOR — Integer Factorization Bounties Clients API](https://apis.io/apis/projectfactor-io/projectfactor-io-clients-api/) — The Clients API from FACTOR — Integer Factorization Bounties, for clients.
+- [FACTOR — Integer Factorization Bounties Openapi.json API](https://apis.io/apis/projectfactor-io/projectfactor-io-openapi-json-api/) — The Openapi.json API from FACTOR — Integer Factorization Bounties, for openapi.json.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [FACTOR — Integer Factorization Bounties Agentic Access](https://apis.io/agentic-access/projectfactor-io/projectfactor-io-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [FACTOR — Integer Factorization Bounties API Rules](https://apis.io/rules/projectfactor-io/projectfactor-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [FACTOR — Integer Factorization Bounties Authentication](https://apis.io/security/projectfactor-io/projectfactor-io-authentication/)
+- [FACTOR — Integer Factorization Bounties Domain Security](https://apis.io/security/projectfactor-io/projectfactor-io-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://projectfactor.io/)
+- [Documentation](https://projectfactor.io/docs)
+- [API reference](https://projectfactor.io/docs/api)
+- [Blog](https://projectfactor.io/blog)
+- [Privacy policy](https://projectfactor.io/privacy)
+- [GitHub](https://github.com/ProjectFACTOR)
+
+## API Evangelist rating
+
+**Kin Score 37.3** — thin · rubric 0.27.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 44.5 |
+| Contract governance | 65.5 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 37.4 |
+| Access clarity | 10.5 |
+
+**Agent readiness 39.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/projectfactor-io/](https://apis.io/providers/projectfactor-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for FACTOR — Integer Factorization Bounties: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/projectfactor-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
